@@ -204,7 +204,7 @@ FOCUS = 0.0          # param6: Optimization focus (-100 to +100). Higher = local
 ANTS = 500           # param7: Number of ants (population size). 0.0 lets MIDACO pick
 KERNEL = 10        
 SEED = 10            # param2: 
-EVALSTOP = 500       # param5: For example: If EVALSTOP=999 is set, than MIDACO will perform its optimization search until 999 consecutive function evaluation did not further improve the current solution.
+EVALSTOP = 250       # param5: For example: If EVALSTOP=999 is set, than MIDACO will perform its optimization search until 999 consecutive function evaluation did not further improve the current solution.
 BALANCE = 0.0        # param12: 
 
 
