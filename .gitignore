@@ -1,0 +1,24 @@
+# MIDACO: commercial software and personal license key - never commit
+midaco.py
+midacopy.dll
+midaco_key.txt
+MIDACO_*.TXT
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Aspen Plus generated / temporary files (only the .bkp files are tracked)
+*.apw
+*.ads
+*.appdf
+*.def
+*.for
+*.his
+*.dmp
+*$backup*
+*Cost/
+_*.dll
+*.opt

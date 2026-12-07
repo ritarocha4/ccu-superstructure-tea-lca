@@ -1,0 +1,7 @@
+# Python >= 3.11 (developed with Python 3.13), Windows only (Aspen Plus COM interface)
+numpy
+pywin32
+olca-ipc==2.6.3
+olca-schema==2.6.2
+ccu_tailor==0.6.4
+# MIDACO (midaco.py + midacopy.dll) is commercial and NOT installed via pip; see README.
