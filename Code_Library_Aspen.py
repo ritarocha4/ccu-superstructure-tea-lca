@@ -1,7 +1,6 @@
 import os
 from time import time
 import win32com.client as win32
-from tokenize import String
 
 class Simulation:
     
@@ -45,7 +44,7 @@ class Simulation:
         # Pass True to run asynchronously as required by Aspen when visible
         self.AspenSimulation.Run2()
 
-    def Give_AspenDocumentName(self) -> String:
+    def Give_AspenDocumentName(self) -> str:
         """Returns name of Aspen document"""
         return self.AspenSimulation.FullName
     def EngineReinit(self) -> None:

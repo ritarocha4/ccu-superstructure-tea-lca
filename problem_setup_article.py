@@ -203,7 +203,7 @@ FSTOP = 0.0          # param3: Stop if objective reaches this specific target va
 FOCUS = 0.0          # param6: Optimization focus (-100 to +100). Higher = local search around current best
 ANTS = 500           # param7: Number of ants (population size). 0.0 lets MIDACO pick
 KERNEL = 10        
-SEED = 10            # param2: 
+SEED = 1             # param2: random seed (the article used SEED = 1 … 10, one run each)
 EVALSTOP = 250       # param5: For example: If EVALSTOP=999 is set, than MIDACO will perform its optimization search until 999 consecutive function evaluation did not further improve the current solution.
 BALANCE = 0.0        # param12: 
 
@@ -706,61 +706,6 @@ def get_outputs_from_aspen(sim_object, ihRoot, strBlocks, x_cont, y_ord):
 
     profit          = income - anualOpEx - annualizedCapEx
     objective_value_profit = -1.0 * profit
-
-    # =========================================================================
-    # DETAILED TEA & UTILITIES BREAKDOWN PRINTS
-    # =========================================================================
-    # 1. Total CAPEX
-    #total_capex = tea.GetCAPEX()
-
-    # 2. Utility Usages & Steam Power Calculations
-    #elec_usage_kw    = utility_totals.get("ELEC", 0.0)   # kW
-    #coolw_usage_kgh  = utility_totals.get("COOLW", 0.0)  # kg/h
-
-    # Helper to calculate thermal power (MW) from Aspen's UTL_DUTY (Gcal/h)
-    #def get_steam_duty_mw(util_name):
-    #    total_gcal_h = 0.0
-    #    for block in blocks_by_utility.get(util_name, []):
-    #        duty_val = safe_get_node(f"\\Data\\Utilities\\{util_name}\\Output\\UTL_DUTY\\{block}")
-    #        if duty_val:
-    #            total_gcal_h += abs(duty_val)
-    #    return total_gcal_h * (4184.0 / 3600.0)  # Gcal/h -> MW
-
-    #hps_usage_mw   = get_steam_duty_mw("HPS")
-    #mps_usage_mw   = get_steam_duty_mw("MPS")
-    #lps_usage_mw   = get_steam_duty_mw("LPS")
-    #total_steam_mw = hps_usage_mw + mps_usage_mw + lps_usage_mw
-
-    # 3. OPEX Component Breakdown (Variable vs Fixed)
-    #raw_materials_cost_yr = tea.GetFeedStreamsTotalCostRate()
-    #utilities_cost_yr     = tea.GetUtilitiesTotalCostRate()
-    #var_opex_yr = raw_materials_cost_yr + utilities_cost_yr
-
-    #fixed_opex_yr = avg_annual_opex - var_opex_yr
-
-    # 4. Print Detailed Metrics to Console
-    #print("\n" + "=" * 60)
-    #print("      DETAILED CAPEX, OPEX & UTILITY BREAKDOWN")
-    #print("=" * 60)
-    #print("  CAPITAL EXPENDITURE:")
-    #print(f"    - Total CAPEX               : ${total_capex:14,.2f}")
-    #print(f"    - Annualized CAPEX          : ${annualizedCapEx:14,.2f} /yr")
-    #print("-" * 60)
-    #print("  OPERATING COSTS (OPEX):")
-    #print(f"    - Variable OPEX             : ${var_opex_yr:14,.2f} /yr")
-    #print(f"      * Raw Materials           : ${raw_materials_cost_yr:14,.2f} /yr")
-    #print(f"      * Utilities Cost          : ${utilities_cost_yr:14,.2f} /yr")
-    #print(f"    - Fixed OPEX                : ${fixed_opex_yr:14,.2f} /yr")
-    #print(f"    - Total OPEX                : ${anualOpEx:14,.2f} /yr")
-    #print("-" * 60)
-    #print("  UTILITY CONSUMPTION RATES:")
-    #print(f"    - Electricity Usage         : {elec_usage_kw:14,.2f} kW")
-    #print(f"    - Cooling Water Usage       : {coolw_usage_kgh:14,.2f} kg/h ({coolw_usage_kgh/1000:,.2f} t/h)")
-    #print(f"    - Total Steam Usage         : {total_steam_mw:14,.2f} MW")
-    #print(f"      * High-Pressure Steam    : {hps_usage_mw:14,.2f} MW")
-    #print(f"      * Medium-Pressure Steam  : {mps_usage_mw:14,.2f} MW")
-    #print(f"      * Low-Pressure Steam     : {lps_usage_mw:14,.2f} MW")
-    #print("=" * 60 + "\n")
 
     
     # 6. Extraction of Product Purities & Constraint Evaluation

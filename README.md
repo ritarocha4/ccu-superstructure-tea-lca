@@ -182,7 +182,7 @@ non-dominated solutions over all feasible evaluations from all 10 runs.
 
 ## License
 
-[TO DECIDE with supervisor: e.g. MIT, see the LICENSE file]
+To add.
 
 ## Citation
 
